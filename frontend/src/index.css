@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-slate-950 text-slate-100;
+  background-image: radial-gradient(circle at top left, rgba(34, 211, 238, 0.12), transparent 30%), radial-gradient(circle at bottom right, rgba(168, 85, 247, 0.12), transparent 25%);
+}
+
+input, button {
+  @apply focus:outline-none;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.8s ease both;
+}
+
